@@ -1,0 +1,78 @@
+@font-face{font-family:Jersey;src:url(pismo/jersey15-latin-ext.woff2) format("woff2");unicode-range:U+100-2FF,U+1E00-1EFF,U+20A0-20CF;font-display:swap}
+@font-face{font-family:Jersey;src:url(pismo/jersey15-latin.woff2) format("woff2");unicode-range:U+0-FF,U+2000-206F,U+2192,U+2212;font-display:swap}
+:root{color-scheme:dark;--noc:#1b1230;--svestka:#2e1b4a;--koral:#e8957c;--krem:#fff4dc;--zlata:#f0c456;--vino:#4a1626;--okraj:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--noc);color:var(--krem);font:18px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,.tl,.lista b{font-family:Jersey,system-ui,sans-serif;font-weight:400;line-height:1.05;text-wrap:balance}
+h1,h2,h3,p,ul,figure{margin:0}
+h2{font-size:clamp(34px,4.6vw,54px)}
+h3{font-size:28px}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--zlata);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--zlata);outline-offset:3px}
+.pas{padding:clamp(44px,7vw,96px) max(var(--okraj),calc((100vw - 1240px)/2))}
+.tl{display:inline-block;padding:.5em .95em .55em;font-size:26px;color:#2a1408;background:var(--zlata);text-decoration:none;box-shadow:inset 0 -5px #b98a24,0 0 0 3px #1b0c10}
+a.tl:hover,.karta:hover .tl{background:#ffdc7a}
+
+/* titulní obrazovka jako ve hře */
+.titul{position:relative;height:min(100svh,62vw);min-height:560px;overflow:hidden;text-align:center;isolation:isolate}
+.titul img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;image-rendering:pixelated;z-index:-1}
+.nazev{position:absolute;inset:7% 16px auto}
+.titul h1{font-size:clamp(64px,10vw,148px);line-height:.95;color:#fff4dc;text-shadow:0 .035em #e8b48c,0 .06em #8a3b3a,0 .09em #3a1226,.03em .1em #1b0c1c}
+.nazev p{display:inline-block;margin-top:.55em;padding:.2em .8em .3em;font:400 clamp(24px,2.6vw,34px)/1.15 Jersey,system-ui,sans-serif;background:#3b2f4eee}
+.dole{position:absolute;inset:auto 16px 7%;display:grid;justify-items:center;gap:16px}
+.dole>p:first-child{padding:.25em .9em;background:#1b1230e0;max-width:32em}
+.jazyk{position:absolute;top:max(14px,env(safe-area-inset-top));right:max(14px,env(safe-area-inset-right));z-index:1;padding:.45em .9em;background:#1b1230e0;color:var(--krem);text-decoration:none}
+
+.pribeh{background:var(--krem);color:#2a1226;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:center}
+.pribeh h2{color:#7a1f35}
+.pribeh p{margin-top:1em;font-size:20px;max-width:34em}
+.obr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,4vw,56px) clamp(20px,3vw,40px);margin-top:36px}
+.velky{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:end;gap:clamp(20px,3vw,40px)}
+.velky h3{font-size:clamp(32px,3.6vw,44px)}
+figcaption{padding-top:14px}
+figcaption p,.povolani p{margin-top:.35em;color:#dccfe6}
+.povolani{background:var(--vino)}
+.povolani ul{list-style:none;padding:0;margin-top:36px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(18px,2.4vw,32px)}
+.povolani img{width:100%;image-rendering:pixelated}
+.povolani h3{margin-top:16px}
+.povolani p{color:#f3d9d3}
+.mapa{background:#120a12}
+.mapa .pas{padding-bottom:32px}
+.mapa p{margin-top:.8em;max-width:38em;font-size:20px}
+.mapa img{width:min(100%,1240px);margin:auto}
+.cena{background:var(--zlata);color:#2a1408;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(28px,5vw,80px);align-items:center}
+.cena h2{font-size:clamp(44px,7vw,88px)}
+.cena p{margin-top:.8em;font-size:20px;max-width:32em}
+.cena ul{list-style:none;padding:0;font:400 clamp(28px,3vw,36px)/1.35 Jersey,system-ui,sans-serif}
+
+footer{padding:36px var(--okraj) calc(36px + env(safe-area-inset-bottom));background:#120a1e;color:#c9b9d6}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 28px;margin-bottom:12px}
+footer a{display:inline-block;padding:8px 0}
+
+.lista{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:14px max(var(--okraj),calc((100vw - 1240px)/2));padding-top:max(14px,env(safe-area-inset-top));background:var(--svestka)}
+.lista b{font-size:30px;color:var(--krem)}
+.lista a{padding:6px 0}
+.lista a:has(b){text-decoration:none}
+.text{max-width:760px;margin:auto;padding:clamp(32px,6vw,72px) 20px}
+.text h1{font-size:clamp(44px,8vw,68px);margin-bottom:.35em}
+.text h2{font-size:30px;color:var(--zlata);margin:1.3em 0 .25em}
+
+.uvod{padding:clamp(36px,6vw,84px) max(var(--okraj),calc((100vw - 1240px)/2)) clamp(28px,4vw,52px)}
+.uvod h1{font-size:clamp(46px,7.5vw,92px)}
+.uvod p{margin-top:.6em;font-size:20px;max-width:36em}
+.karta{display:block;position:relative;color:var(--krem);text-decoration:none}
+.karta img{width:100%;height:clamp(420px,46vw,640px);object-fit:cover;object-position:50% 25%;image-rendering:pixelated}
+.karta>div{position:absolute;inset:auto 0 0;padding:28px max(var(--okraj),calc((100vw - 1240px)/2)) 34px;background:#1b1230eb;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 28px;align-items:center}
+.karta h2{font-size:clamp(40px,5.4vw,66px)}
+.karta .tl{grid-column:2;grid-row:1/3}
+@media(max-width:760px){
+ .pribeh,.velky,.cena{grid-template-columns:minmax(0,1fr)}
+ .obr{grid-template-columns:minmax(0,1fr)}
+ .povolani ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .povolani h3{font-size:25px}.povolani p{font-size:16px;line-height:1.45}
+ .titul{height:min(100svh,190vw)}
+ .karta>div{grid-template-columns:minmax(0,1fr)}.karta .tl{grid-column:1;grid-row:auto;justify-self:start;margin-top:14px}
+}
+@media(max-aspect-ratio:4/5){.nazev{top:9%}.titul h1{font-size:clamp(58px,17vw,120px)}}
