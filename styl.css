@@ -47,6 +47,7 @@ figcaption p,.povolani p{margin-top:.35em;color:#dccfe6}
 .cena{background:var(--zlata);color:#2a1408;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:clamp(28px,5vw,80px);align-items:center}
 .cena h2{font-size:clamp(44px,7vw,88px)}
 .cena p{margin-top:.8em;font-size:20px;max-width:32em}
+.cena h3{margin-top:22px;font-size:32px}.cena h3+p{margin-top:.25em}
 .cena ul{list-style:none;padding:0;font:400 clamp(28px,3vw,36px)/1.35 Jersey,system-ui,sans-serif}
 
 footer{padding:36px var(--okraj) calc(36px + env(safe-area-inset-bottom));background:#120a1e;color:#c9b9d6}
