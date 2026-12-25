@@ -1,0 +1,30 @@
+@font-face{font-family:Rezba;font-weight:700;src:url(pismo/grenze-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F;font-display:swap}
+@font-face{font-family:Rezba;font-weight:700;src:url(pismo/grenze-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2212;font-display:swap}
+@font-face{font-family:Aleg;font-weight:400;src:url(pismo/alegreya-sans-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F;font-display:swap}
+@font-face{font-family:Aleg;font-weight:400;src:url(pismo/alegreya-sans-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2212;font-display:swap}
+@font-face{font-family:Aleg;font-weight:700;src:url(pismo/alegreya-sans-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F;font-display:swap}
+@font-face{font-family:Aleg;font-weight:700;src:url(pismo/alegreya-sans-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+2212;font-display:swap}
+.lipa{--noc:#2e0f22;--svestka:#4a1532;--krem:#fff5dc;--zlata:#f3b838;--vino:#4a1532;background:var(--noc);font:19px/1.6 Aleg,system-ui,sans-serif}
+.lipa h1,.lipa h2,.lipa h3,.lipa .tl,.lipa .lista b{font-family:Rezba,Georgia,serif;font-weight:700;line-height:1.08}
+.lipa .titul{height:min(100svh,55.5vw);min-height:0;aspect-ratio:auto}
+.lipa .titul img{image-rendering:auto;object-position:50% 20%}
+.lipa .jazyk{top:auto;bottom:14px;background:#2e0f22e6}
+.uvitani{display:grid;justify-items:center;gap:14px;text-align:center;padding:clamp(30px,4vw,54px) var(--okraj) clamp(36px,5vw,64px);background:#c9842b;color:#2a0c18}
+.uvitani h1{font-size:clamp(38px,5.4vw,68px)}
+.uvitani p:not(.tl){font-size:22px;max-width:34em}
+.lipa .tl{padding:.5em 1.7em .55em;color:#fff5dc;background:#1d5a45;box-shadow:none;clip-path:polygon(0 0,100% 0,calc(100% - 16px) 50%,100% 100%,0 100%,16px 50%)}
+.rody{background:var(--svestka)}
+.rody>p{margin-top:.6em;font-size:22px;max-width:36em}
+.rody ul{list-style:none;padding:0;margin-top:36px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.4vw,20px)}
+.rody li{padding:26px 16px 62px;text-align:center;background:var(--b);clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 34px),0 100%)}
+.rody li:nth-child(1){--b:#17676f}.rody li:nth-child(2){--b:#31549f}.rody li:nth-child(3){--b:#96501f}.rody li:nth-child(4){--b:#9b2c60}.rody li:nth-child(5){--b:#573a98}
+.rody h3{font-size:27px}.rody b{display:block;margin:.35em 0 .7em;color:#ffdf8a;font-size:19px}.rody li p{line-height:1.4}
+.lipa .pribeh{color:#2a0c18}.lipa .pribeh h2{color:#8a1f2d}
+.lipa figcaption p{color:#ecd3c4}
+.lipa .mapa{background:#1f0a18}
+.lipa .cena{background:var(--zlata);color:#2a0c18}
+.lipa .cena h2{font-size:clamp(38px,5vw,66px)}
+.lipa footer{background:#1f0a18;color:#d9bdb0}
+@media(max-width:900px){.rody ul{grid-template-columns:repeat(6,minmax(0,1fr))}.rody li{grid-column:span 2}.rody li:nth-child(n+4){grid-column:span 3}}
+@media(max-width:560px){.rody ul{grid-template-columns:minmax(0,1fr)}.rody li,.rody li:nth-child(n+4){grid-column:auto;padding:20px 18px;text-align:start;clip-path:polygon(0 0,100% 0,calc(100% - 20px) 50%,100% 100%,0 100%);padding-right:40px}.rody b{margin:.15em 0 .3em}}
+@media(max-aspect-ratio:4/5){.lipa .titul{height:auto;aspect-ratio:440/575}.lipa .titul img{object-position:50% 0}}

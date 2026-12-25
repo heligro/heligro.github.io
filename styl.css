@@ -67,6 +67,10 @@ footer a{display:inline-block;padding:8px 0}
 .karta>div{position:absolute;inset:auto 0 0;padding:28px max(var(--okraj),calc((100vw - 1240px)/2)) 34px;background:#1b1230eb;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 28px;align-items:center}
 .karta h2{font-size:clamp(40px,5.4vw,66px)}
 .karta .tl{grid-column:2;grid-row:1/3}
+.karta+.karta{margin-top:clamp(18px,2.4vw,32px)}
+.karta.lipa img{image-rendering:auto;object-position:50% 12%}
+.karta.lipa>div{background:#4a1532f0}
+@media(max-width:600px){.karta img{height:auto;aspect-ratio:440/690;object-position:50% 0}.karta.lipa img{object-position:50% 0}}
 @media(max-width:760px){
  .pribeh,.velky,.cena{grid-template-columns:minmax(0,1fr)}
  .obr{grid-template-columns:minmax(0,1fr)}
