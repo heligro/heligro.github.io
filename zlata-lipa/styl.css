@@ -8,7 +8,7 @@
 .lipa h1,.lipa h2,.lipa h3,.lipa .tl,.lipa .lista b{font-family:Rezba,Georgia,serif;font-weight:700;line-height:1.08}
 .lipa .titul{height:min(100svh,55.5vw);min-height:0;aspect-ratio:auto}
 .lipa .titul img{image-rendering:auto;object-position:50% 20%}
-.lipa .jazyk{top:auto;bottom:14px;background:#2e0f22e6}
+.lipa .zpet,.lipa .jazyk{top:auto;bottom:14px;background:#2e0f22e6}
 .uvitani{display:grid;justify-items:center;gap:14px;text-align:center;padding:clamp(30px,4vw,54px) var(--okraj) clamp(36px,5vw,64px);background:#c9842b;color:#2a0c18}
 .uvitani h1{font-size:clamp(38px,5.4vw,68px)}
 .uvitani p:not(.tl){font-size:22px;max-width:34em}
