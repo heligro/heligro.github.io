@@ -13,19 +13,59 @@
 .uvitani h1{font-size:clamp(38px,5.4vw,68px)}
 .uvitani p:not(.tl){font-size:22px;max-width:34em}
 .lipa .tl{padding:.5em 1.7em .55em;color:#fff5dc;background:#1d5a45;box-shadow:none;clip-path:polygon(0 0,100% 0,calc(100% - 16px) 50%,100% 100%,0 100%,16px 50%)}
-.rody{background:var(--svestka)}
-.rody>p{margin-top:.6em;font-size:22px;max-width:36em}
-.rody ul{list-style:none;padding:0;margin-top:36px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.4vw,20px)}
-.rody li{padding:26px 16px 62px;text-align:center;background:var(--b);clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 34px),0 100%)}
-.rody li:nth-child(1){--b:#17676f}.rody li:nth-child(2){--b:#31549f}.rody li:nth-child(3){--b:#96501f}.rody li:nth-child(4){--b:#9b2c60}.rody li:nth-child(5){--b:#573a98}
-.rody h3{font-size:27px}.rody b{display:block;margin:.35em 0 .7em;color:#ffdf8a;font-size:19px}.rody li p{line-height:1.4}
 .lipa .pribeh{color:#2a0c18}.lipa .pribeh h2{color:#8a1f2d}
 .lipa figcaption p{color:#ecd3c4}
-.lipa .mapa{background:#1f0a18}
 .lipa .cena{background:var(--zlata);color:#2a0c18}
 .lipa .cena h2{font-size:clamp(38px,5vw,66px)}
 .lipa footer{background:#1f0a18;color:#d9bdb0}
-@media(max-width:900px){.rody ul{grid-template-columns:repeat(6,minmax(0,1fr))}.rody li{grid-column:span 2}.rody li:nth-child(n+4){grid-column:span 3}}
-@media(max-width:560px){.rody ul{grid-template-columns:minmax(0,1fr)}.rody li,.rody li:nth-child(n+4){grid-column:auto;padding:20px 18px;text-align:start;clip-path:polygon(0 0,100% 0,calc(100% - 20px) 50%,100% 100%,0 100%);padding-right:40px}.rody b{margin:.15em 0 .3em}}
 @media(max-aspect-ratio:4/5){.lipa .titul{height:auto;aspect-ratio:440/575}.lipa .titul img{object-position:50% 0}}
-@media(min-width:1100px){.lipa{font-size:clamp(19px,.45vw + 12px,25px)}.lipa .titul{height:clamp(420px,72svh,1100px)}.lipa .titul img{object-position:50% 12%}.uvitani h1{font-size:clamp(52px,3.6vw,84px)}.uvitani{padding-block:clamp(30px,2.6vw,60px)}.rody h3{font-size:clamp(27px,1.6vw,38px)}.rody b{font-size:1.05em}.rody li{padding:clamp(26px,2vw,44px) 18px clamp(66px,4.4vw,96px)}.lipa .uvitani p:not(.tl),.rody>p{font-size:1.15em}}
+@media(min-width:1100px){.lipa{font-size:clamp(19px,.45vw + 12px,25px)}.lipa .titul{height:clamp(420px,72svh,1100px)}.lipa .titul img{object-position:50% 12%}.uvitani h1{font-size:clamp(52px,3.6vw,84px)}.uvitani{padding-block:clamp(30px,2.6vw,60px)}.lipa .uvitani p:not(.tl){font-size:1.15em}}
+
+/* rody a jejich bojovníci */
+.rody{background:var(--svestka)}
+.rody .pas{padding-bottom:clamp(28px,3vw,52px)}
+.rody .pas p{margin-top:.6em;font-size:1.15em;max-width:36em}
+.rod{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:clamp(20px,3vw,56px);align-items:center;padding:clamp(26px,2.8vw,54px) var(--kraj);background:var(--b)}
+.rod.S{--b:#12606a}.rod.P{--b:#2d50a0}.rod.L{--b:#8c4a1c}.rod.Z{--b:#94275a}.rod.R{--b:#523692}
+.rod h3{font-size:clamp(34px,2.6vw,58px)}
+.rod b{display:block;margin:.1em 0 .5em;color:#ffdf8a;font-size:1.1em}
+.rod p{line-height:1.45}
+.rod ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px clamp(6px,.8vw,18px)}
+.rod li{display:flex;flex-direction:column;text-align:center;font-size:clamp(14px,.85em,19px);line-height:1.2}
+.rod img,.kronika img{width:100%;aspect-ratio:1/1;height:auto;object-fit:contain;object-position:50% 100%}
+.rod span{margin-top:10px}
+/* Kronika */
+.kronika{padding-top:0;background:var(--krem);color:#2a0c18}
+.kronika>h3{color:#8a1f2d;font-size:clamp(30px,2.2vw,46px)}
+.kronika ul{list-style:none;padding:0;margin-top:24px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.4vw,44px) clamp(24px,3.4vw,64px)}
+.kronika li{display:grid;grid-template-columns:clamp(96px,10vw,200px) minmax(0,1fr);gap:clamp(16px,1.6vw,32px);align-items:start}
+.kronika h4{margin:0;font:700 clamp(25px,1.7vw,36px)/1.1 Rezba,Georgia,serif}
+.kronika b{display:inline-block;margin:.45em .7em 0 0;padding:.1em .7em .15em;color:#fff5dc;background:#1d5a45;font-size:.88em}
+.kronika b.P{background:#523692}
+.kronika i{font-style:normal;color:#6a3b46;font-size:.95em}
+.kronika li p{margin-top:.5em;line-height:1.5}
+/* kampaně */
+.knihy{background:#1f0a18}
+.knihy>p{margin-top:.7em;font-size:1.15em;max-width:42em}
+.knihy>div{margin-top:clamp(26px,3vw,52px);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(18px,1.8vw,34px)}
+.knihy article{grid-column:span 2;display:flex;flex-direction:column;background:var(--b)}
+.knihy .S{--b:#12606a}.knihy .P{--b:#2d50a0}.knihy .L{--b:#8c4a1c}.knihy .Z{--b:#94275a}.knihy .R{--b:#523692}.knihy .zeme{--b:#1d5a45}
+.knihy .Z,.knihy .R{grid-column:span 3}
+.knihy article img{width:100%}
+.knihy article>div{padding:clamp(18px,1.6vw,32px)}
+.knihy h3{font-size:clamp(29px,2vw,46px)}
+.knihy b{color:#ffdf8a}
+.knihy article p{margin-top:.4em;line-height:1.45}
+.knihy ol{list-style:none;padding:0;margin:14px 0 0}
+.knihy ol li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:.42em 0;border-top:1px solid #ffffff3d;line-height:1.25}
+.knihy ol i{font-style:normal;color:#ffe9b8;text-align:end;font-size:.92em}
+.knihy .zeme{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.knihy .zeme img{height:100%;object-fit:cover}
+/* hudba */
+.hudba{background:var(--svestka);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(26px,5vw,90px);align-items:center}
+.hudba p{margin-top:.8em;font-size:1.1em;max-width:30em}
+.hudba ul{list-style:none;padding:0;display:grid;gap:22px}
+.hudba h3{margin-bottom:8px}
+.hudba audio{display:block;width:100%}
+@media(max-width:1000px){.rod{grid-template-columns:minmax(0,1fr)}.rod p{max-width:38em}.knihy article,.knihy .Z,.knihy .R{grid-column:span 3}.knihy .L{grid-column:1/-1}.knihy .zeme{grid-template-columns:minmax(0,1fr)}.knihy .zeme img{height:auto}}
+@media(max-width:760px){.kronika ul,.hudba{grid-template-columns:minmax(0,1fr)}.rod ul{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 8px}.rod li{width:calc(25% - 6px)}.knihy article,.knihy .Z,.knihy .R,.knihy .L{grid-column:1/-1}}
