@@ -28,3 +28,4 @@
 @media(max-width:900px){.rody ul{grid-template-columns:repeat(6,minmax(0,1fr))}.rody li{grid-column:span 2}.rody li:nth-child(n+4){grid-column:span 3}}
 @media(max-width:560px){.rody ul{grid-template-columns:minmax(0,1fr)}.rody li,.rody li:nth-child(n+4){grid-column:auto;padding:20px 18px;text-align:start;clip-path:polygon(0 0,100% 0,calc(100% - 20px) 50%,100% 100%,0 100%);padding-right:40px}.rody b{margin:.15em 0 .3em}}
 @media(max-aspect-ratio:4/5){.lipa .titul{height:auto;aspect-ratio:440/575}.lipa .titul img{object-position:50% 0}}
+@media(min-width:1100px){.lipa{font-size:clamp(19px,.45vw + 12px,25px)}.lipa .titul{height:clamp(420px,72svh,1100px)}.lipa .titul img{object-position:50% 12%}.uvitani h1{font-size:clamp(52px,3.6vw,84px)}.uvitani{padding-block:clamp(30px,2.6vw,60px)}.rody h3{font-size:clamp(27px,1.6vw,38px)}.rody b{font-size:1.05em}.rody li{padding:clamp(26px,2vw,44px) 18px clamp(66px,4.4vw,96px)}.lipa .uvitani p:not(.tl),.rody>p{font-size:1.15em}}
