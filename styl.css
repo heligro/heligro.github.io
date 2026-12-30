@@ -22,7 +22,7 @@ a.tl:hover,.karta:hover .tl{background:#ffdc7a}
 .titul h1{font-size:clamp(64px,10vw,148px);line-height:.95;color:#fff4dc;text-shadow:0 .035em #e8b48c,0 .06em #8a3b3a,0 .09em #3a1226,.03em .1em #1b0c1c}
 .nazev p{display:inline-block;margin-top:.55em;padding:.2em .8em .3em;font:400 clamp(24px,2.6vw,34px)/1.15 Jersey,system-ui,sans-serif;background:#3b2f4eee}
 .dole{position:absolute;inset:auto 16px 7%;display:grid;justify-items:center;gap:16px}
-.dole>p:first-child{padding:.25em .9em;background:#1b1230e0;max-width:32em}
+.dole>p{padding:.25em .9em;background:#1b1230e0;max-width:32em}
 .zpet{left:max(14px,env(safe-area-inset-left))}
 .jazyk{right:max(14px,env(safe-area-inset-right))}
 .zpet,.jazyk{position:absolute;top:max(14px,env(safe-area-inset-top));z-index:1;padding:.45em .9em;background:#1b1230e0;color:var(--krem);text-decoration:none}
